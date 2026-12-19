@@ -1,0 +1,24 @@
+Opal-decision-1
+Copyright 2026 zen-ai
+
+Modified version of embeddinggemma-2-multimodal-typed-decision by Danny Dasilva.
+Licensed under the Apache License, Version 2.0 (see LICENSE). Original notice follows.
+
+---
+
+EmbeddingGemma 2 Multimodal Typed Decision
+Copyright 2026 Danny Dasilva
+
+This model is a fine-tuned derivative of EmbeddingGemma 2 (https://huggingface.co/google/embeddinggemma-2),
+developed by Google DeepMind and released under the Apache License, Version 2.0.
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Box training data attribution (data is not redistributed in this repository):
+COCO / COCO-Text (COCO Consortium; Veit et al.), LVIS, Visual Genome and Open Images
+annotations: CC BY 4.0. Open Images training photos selected under CC BY 2.0;
+other source images retain their individual licences.
+DocLayNet: IBM / DS4SD, CDLA-Permissive-1.0.
+Big Buck Bunny and Elephants Dream: Blender Foundation / Orange Open Movie Project,
+CC BY 3.0 / CC BY 3.0 US. Commons aerial videos: CC BY, CC0 or public domain.
+Refer code: Apache-2.0; the RefCOCO-family dataset copies state no dataset licence.
+See README.md for training-data details and evaluation-only sources.
