@@ -86,17 +86,17 @@ Download the version for your computer and ask. Each model page has its own inst
 
 ```bash
 # Mac with Apple silicon
-huggingface-cli download Z3NN001/Opal-decision-1-MLX-bf16 --local-dir Opal-decision-1-MLX-bf16
+hf download Z3NN001/Opal-decision-1-MLX-bf16 --local-dir Opal-decision-1-MLX-bf16
 pip install -r mlx/requirements.txt
 python mlx/opal_decision_mlx.py clip.mp4 "What is the person doing?" "cooking" "dancing" "none of these" --model Opal-decision-1-MLX-bf16
 
 # NVIDIA GPU or CPU, with PyTorch
-huggingface-cli download Z3NN001/Opal-decision-1-bf16 --local-dir Opal-decision-1-bf16
+hf download Z3NN001/Opal-decision-1-bf16 --local-dir Opal-decision-1-bf16
 pip install -r pytorch/requirements.txt
 python pytorch/opal_decision.py clip.mp4 "What is the person doing?" "cooking" "dancing" "none of these" --model Opal-decision-1-bf16
 
 # Windows, Linux or macOS, with llama.cpp 0.8.0 or later (tested on macOS so far)
-huggingface-cli download Z3NN001/Opal-decision-1-GGUF --local-dir Opal-decision-1-GGUF
+hf download Z3NN001/Opal-decision-1-GGUF --local-dir Opal-decision-1-GGUF
 pip install -r gguf/requirements.txt
 python gguf/opal_decision_gguf.py clip.mp4 "What is the person doing?" "cooking" "dancing" "none of these" --model Opal-decision-1-GGUF
 ```
