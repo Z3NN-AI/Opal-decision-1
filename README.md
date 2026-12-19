@@ -54,7 +54,7 @@ Author: zen-ai (Z3NN001).
 
 ## Results
 
-On videos it had never seen:
+Every test clip was kept apart from the training data: no clip is in both.
 
 | Test | Result |
 |---|---|
@@ -64,7 +64,7 @@ On videos it had never seen:
 | Naming the action, 10 options, English | **86 %** |
 | Naming the action, 10 options, Spanish | **88 %** |
 
-How often it agrees with a much larger vision model, on about 590 clips it had never seen, half in English and half in Spanish:
+How often it agrees with a much larger vision model, on about 590 of those test clips, asked in English and in Spanish:
 
 | Question | Agreement |
 |---|---|
@@ -134,9 +134,16 @@ for start in range(0, 920, 10):                                   # 10-second wi
 
 - Write short, clear options, and add "none of these" when the answer may be missing.
 - Write the question and the options in the same language.
-- It reads text on screen, so a caption can also change the answer.
-- It looks at 4 frames: for something very brief, use a shorter window. Counting more than two or three people and what
-  happened first are harder for it. Do not use its ratings as a safety system.
+- For something very brief, use a shorter clip or window.
+
+## Intended use and limitations
+
+Made for sorting, tagging, searching and routing videos and photos, and as the eyes of an app or an agent.
+
+- It looks at 4 frames, so it can miss a quick gesture. Counting more than two or three people and telling what happened
+  first are harder for it.
+- A caption on the screen can change the answer.
+- Do not use its ratings as a safety system, and please do not use it to identify or monitor people.
 
 ## Training data
 
@@ -148,4 +155,3 @@ for start in range(0, 920, 10):                                   # 10-second wi
 Apache 2.0. Built on [EmbeddingGemma 2](https://huggingface.co/google/embeddinggemma-2) by Google and
 [embeddinggemma-2-multimodal-typed-decision](https://huggingface.co/Danny-Dasilva/embeddinggemma-2-multimodal-typed-decision)
 by Danny Dasilva (see `NOTICE`). Independent work, not made or endorsed by them. Gemma is a trademark of Google LLC.
-Please do not use it to identify or monitor people.
